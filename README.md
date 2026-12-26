@@ -1,27 +1,99 @@
-<img align="center" src="https://ampron.eu/wp-content/uploads/2019/01/code-developer.gif">
-<h1 align="center">Hi 👋, I'm Aravind Ganesh</h1>
-<h3 align="center">Meticulous web developer with over 7.5 years of front end experience.</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=aravindfrontend&label=Profile%20views&color=0e75b6&style=flat" alt="aravindfrontend" /> </p>
-
-- 🔭 I’m currently working on **e-commerce project**
-
-- 🌱 I’m currently learning **React,Next JS,Node Js**
-
-- 📫 How to reach me **aravindgraj197@gmail.com**
-
-- ⚡ Fun fact **Can't bend our arm backward & can't bend our leg forward-Accept the fact 😊**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/aravind-g-frontend" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aravind-g-frontend" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/aravinduni5" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="aravinduni5" height="30" width="40" /></a>
+<p align="center">
+  <img src="cards/hero.svg" width="840" alt="Aravind Ganesh, frontend developer. A hand of trump cards fans out, with Aravind as the king.">
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://gulpjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gulp/gulp-plain.svg" alt="gulp" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.invisionapp.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/invisionapp/invisionapp-icon.svg" alt="invision" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+I keep turning things into games. I've built a [WWE trump card game](https://github.com/aravindFrontEnd/wwe-trump-card) and a [Pokémon one](https://github.com/aravindFrontEnd/pokemon), so my profile is a trump card game too.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=aravindfrontend&show_icons=true&locale=en" alt="aravindfrontend" /></p>
+## Play a round
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=aravindfrontend&" alt="aravindfrontend" /></p>
+Highest number wins. You hold **Swalpa**. My card is face down. Call a stat.
 
+<p align="center">
+  <img src="cards/swalpa.svg" width="230" alt="Your card, Swalpa. Lines of code 17,874. npm packages 19. Commits 10. UI frameworks 1. Year 2026.">
+  &nbsp;&nbsp;
+  <img src="cards/back.svg" width="230" alt="My card, face down">
+</p>
+
+<details>
+<summary><b>I call lines of code</b> (17,874)</summary>
+<br>
+<img src="cards/micro-frontends.svg" width="200" align="left" hspace="16" alt="My card: Micro Frontends">
+
+### You win, 17,874 to 950
+
+I had **Micro Frontends**. Four frameworks, under a thousand lines. Small card, big ideas, no chance.
+
+<br clear="left">
+</details>
+
+<details>
+<summary><b>I call npm packages</b> (19)</summary>
+<br>
+<img src="cards/micro-frontends.svg" width="200" align="left" hspace="16" alt="My card: Micro Frontends">
+
+### I win, 30 to 19
+
+I had **Micro Frontends**. The only game where a heavier `node_modules` is a good thing.
+
+<br clear="left">
+</details>
+
+<details>
+<summary><b>I call commits</b> (10)</summary>
+<br>
+<img src="cards/micro-frontends.svg" width="200" align="left" hspace="16" alt="My card: Micro Frontends">
+
+### You win, 10 to 1
+
+I had **Micro Frontends**. One commit, called "Initial commit". We've all done it.
+
+<br clear="left">
+</details>
+
+<details>
+<summary><b>I call UI frameworks</b> (1)</summary>
+<br>
+<img src="cards/micro-frontends.svg" width="200" align="left" hspace="16" alt="My card: Micro Frontends">
+
+### I win, 4 to 1
+
+I had **Micro Frontends**. React, Angular, Vue and Svelte on one page. You walked right into it.
+
+<br clear="left">
+</details>
+
+<details>
+<summary><b>I call year</b> (2026)</summary>
+<br>
+<img src="cards/micro-frontends.svg" width="200" align="left" hspace="16" alt="My card: Micro Frontends">
+
+### You win, 2026 to 2025
+
+I had **Micro Frontends**. Beaten by one year. In frontend time, that's a generation.
+
+<br clear="left">
+</details>
+
+## The full deck
+
+Every card is a real repo. Tap one to open it.
+
+<p align="center">
+  <a href="https://github.com/aravindFrontEnd/swalpa-kannada"><img src="cards/swalpa.svg" width="250" alt="Swalpa: speak Kannada with 3D characters"></a>
+  <a href="https://github.com/aravindFrontEnd/pokemon"><img src="cards/pokemon.svg" width="250" alt="Pokémon Card Club: two-player stat battles in private rooms"></a>
+  <a href="https://github.com/aravindFrontEnd/framepick"><img src="cards/framepick.svg" width="250" alt="Framepick: swipe through a photo shoot and keep the best"></a>
+  <a href="https://github.com/aravindFrontEnd/right-news"><img src="cards/right-news.svg" width="250" alt="Right News: AI reads the framing in Indian news"></a>
+  <a href="https://github.com/aravindFrontEnd/namaste-Concept-Quest"><img src="cards/protocol-arcade.svg" width="250" alt="Protocol Arcade: system design, one decision at a time"></a>
+  <a href="https://github.com/aravindFrontEnd/Micro_Front_End"><img src="cards/micro-frontends.svg" width="250" alt="Micro Frontends: React, Angular, Vue and Svelte in one page"></a>
+  <a href="https://github.com/aravindFrontEnd/wwe-trump-card"><img src="cards/wwe-trump-card.svg" width="250" alt="WWE Trump Card: the playground classic, in React"></a>
+  <a href="https://github.com/aravindFrontEnd/tech-millionaire"><img src="cards/tech-millionaire.svg" width="250" alt="Tech Millionaire: a quiz show with three lifelines"></a>
+  <a href="https://www.linkedin.com/in/aravind-g-frontend/"><img src="cards/joker.svg" width="250" alt="Joker: your project goes here. Message me on LinkedIn."></a>
+</p>
+
+**Start with Swalpa:** [try it live](https://swalpa-kannada-ten.vercel.app/) or [watch the demo](https://youtu.be/JmS_729-6dc).
+
+## Deal me in
+
+[LinkedIn](https://www.linkedin.com/in/aravind-g-frontend/) · [Email](mailto:aravindgraj197@gmail.com) · [LeetCode](https://www.leetcode.com/aravinduni5)
+
+<sub>Stats counted from the repos on 26 December 2026. Lines of code skips blank lines. And no, you can't bend your arm backward either. Accept the fact.</sub>
